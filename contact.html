@@ -1,0 +1,309 @@
+<!-- /contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Elite Cosmic Clinic in Solapur, Maharashtra. Book a consultation, view our address, operating hours, and reach our dermatology experts.">
+    <meta name="keywords" content="contact dermatologist Solapur, book skin consultation Solapur, Elite Cosmic Clinic address, clinic hours Solapur, skin doctor appointment">
+    <title>Contact Us | Elite Cosmic Clinic — Book a Consultation in Solapur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FFFBF5',
+                            100: '#FFF8F0',
+                            200: '#FEF5EC',
+                            300: '#FDF0E0',
+                            400: '#FAE8D4',
+                            500: '#F5DCC3',
+                        },
+                        champagne: {
+                            200: '#F0E2CC',
+                            300: '#E8D5B8',
+                            400: '#D4B98C',
+                            500: '#C9A96E',
+                            600: '#B8944A',
+                            700: '#A07D3D',
+                            800: '#8B6A32',
+                        },
+                        warmslate: {
+                            500: '#7A7670',
+                            600: '#6B6660',
+                            700: '#5C5852',
+                            800: '#4A4742',
+                            900: '#3D3A35',
+                            950: '#2C2926',
+                        },
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'ui-serif', 'serif'],
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'fade-up': 'fadeUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        fadeUp: { '0%': { opacity: '0', transform: 'translateY(30px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream-50 text-warmslate-900 font-sans antialiased">
+
+    <!-- ========== HEADER ========== -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-400 bg-cream-50/85 backdrop-blur-xl shadow-sm" id="mainNav">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 lg:py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 z-10 flex-shrink-0">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-champagne-400 to-champagne-600 flex items-center justify-center shadow-lg shadow-champagne-500/25">
+                    <span class="text-white font-serif text-xl sm:text-2xl font-bold leading-none">E</span>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 leading-tight block">Elite Cosmic</span>
+                    <span class="text-xs text-champagne-600 tracking-widest uppercase leading-tight block">Clinic</span>
+                </div>
+            </a>
+            <ul class="hidden lg:flex items-center gap-1 xl:gap-2">
+                <li><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">Home</a></li>
+                <li><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">About</a></li>
+                <li><a href="services.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">Services</a></li>
+                <li><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300 active-nav">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-3 z-10">
+                <a href="contact.html#booking-form" class="hidden sm:inline-flex items-center gap-2 bg-champagne-500 hover:bg-champagne-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-lg shadow-champagne-500/30 transition-all duration-300 transform hover:-translate-y-0.5">Book Consultation</a>
+                <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-full text-warmslate-700 hover:bg-cream-200 transition-colors duration-300" aria-label="Toggle menu" aria-expanded="false">
+                    <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobileMenu" class="lg:hidden bg-cream-50/98 backdrop-blur-xl border-t border-cream-300 shadow-2xl transition-all duration-400 max-h-0 overflow-hidden">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Home</a>
+                <a href="about.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">About</a>
+                <a href="services.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Services</a>
+                <a href="contact.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Contact</a>
+                <a href="contact.html#booking-form" class="block mt-3 text-center bg-champagne-500 hover:bg-champagne-600 text-white px-5 py-3 rounded-full text-sm font-semibold shadow-lg shadow-champagne-500/25 transition-all duration-300">Book Consultation</a>
+            </div>
+        </div>
+    </header>
+    <div class="h-16 lg:h-20"></div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <!-- Page Hero -->
+        <section class="bg-gradient-to-b from-cream-100 to-cream-50 py-14 sm:py-20 text-center">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+                <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">Get In Touch</span>
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-warmslate-950 mt-3 mb-4">Let's Start Your<br>Skin Journey</h1>
+                <p class="text-warmslate-600 text-base sm:text-lg max-w-xl mx-auto">Visit our clinic in Solapur or book a consultation online. We're here to help you achieve your healthiest skin.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT INFO + MAP -->
+        <section class="py-12 sm:py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-3 gap-8 lg:gap-12">
+                    <div class="lg:col-span-1 space-y-6 reveal-on-scroll">
+                        <div class="bg-cream-50 rounded-2xl p-6 border border-cream-200">
+                            <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-3">📍 Clinic Address</h3>
+                            <address class="not-italic text-warmslate-600 leading-relaxed text-sm">
+                                42, Goldfinch Complex,<br>
+                                Railway Lines,<br>
+                                Solapur – 413001,<br>
+                                Maharashtra, India
+                            </address>
+                        </div>
+                        <div class="bg-cream-50 rounded-2xl p-6 border border-cream-200">
+                            <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-3">🕒 Operating Hours</h3>
+                            <ul class="space-y-2 text-sm text-warmslate-600">
+                                <li class="flex justify-between"><span>Monday – Saturday</span><span class="font-medium text-warmslate-800">9:00 AM – 8:00 PM</span></li>
+                                <li class="flex justify-between"><span>Sunday</span><span class="font-medium text-warmslate-800">10:00 AM – 2:00 PM</span></li>
+                            </ul>
+                            <p class="text-xs text-warmslate-500 mt-2">Closed on public holidays</p>
+                        </div>
+                        <div class="bg-cream-50 rounded-2xl p-6 border border-cream-200">
+                            <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-3">📞 Quick Contact</h3>
+                            <p class="text-sm text-warmslate-600"><a href="tel:+912172000000" class="hover:text-champagne-600 transition-colors">+91 217 200 0000</a></p>
+                            <p class="text-sm text-warmslate-600 mt-1"><a href="mailto:care@elitecosmicclinic.com" class="hover:text-champagne-600 transition-colors">care@elitecosmicclinic.com</a></p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 reveal-on-scroll">
+                        <div class="rounded-2xl overflow-hidden shadow-lg border border-cream-200 h-64 sm:h-80 lg:h-full min-h-[300px] bg-warmslate-800 flex items-center justify-center">
+                            <div class="text-center text-cream-400 p-6">
+                                <svg class="w-12 h-12 mx-auto mb-3 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <p class="text-lg font-medium">Google Maps</p>
+                                <p class="text-sm opacity-70">Elite Cosmic Clinic, Solapur</p>
+                                <p class="text-xs opacity-50 mt-1">42, Goldfinch Complex, Railway Lines,<br>Solapur – 413001, Maharashtra</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING FORM -->
+        <section id="booking-form" class="py-16 sm:py-20 bg-cream-50 scroll-mt-20" aria-labelledby="booking-heading">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10 reveal-on-scroll">
+                    <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">Book a Consultation</span>
+                    <h2 id="booking-heading" class="font-serif text-3xl sm:text-4xl font-bold text-warmslate-950 mt-2 mb-4">Schedule Your Visit</h2>
+                    <p class="text-warmslate-600">Fill in your details and we'll confirm your appointment within 24 hours.</p>
+                </div>
+                <div class="bg-white rounded-3xl shadow-xl p-6 sm:p-10 border border-cream-200 reveal-on-scroll">
+                    <!-- Step Indicators -->
+                    <div class="flex items-center justify-center gap-2 sm:gap-4 mb-10 flex-wrap">
+                        <div class="flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-full bg-champagne-500 text-white flex items-center justify-center text-sm font-bold shadow-md">1</span>
+                            <span class="text-xs sm:text-sm font-medium text-warmslate-700">Personal Info</span>
+                        </div>
+                        <span class="text-cream-400 text-lg">→</span>
+                        <div class="flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-full bg-cream-200 text-warmslate-600 flex items-center justify-center text-sm font-bold">2</span>
+                            <span class="text-xs sm:text-sm font-medium text-warmslate-500">Service Needed</span>
+                        </div>
+                        <span class="text-cream-400 text-lg">→</span>
+                        <div class="flex items-center gap-2">
+                            <span class="w-8 h-8 rounded-full bg-cream-200 text-warmslate-600 flex items-center justify-center text-sm font-bold">3</span>
+                            <span class="text-xs sm:text-sm font-medium text-warmslate-500">Schedule</span>
+                        </div>
+                    </div>
+                    <!-- Form -->
+                    <form class="space-y-6" id="consultationForm" novalidate>
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="fullName" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Full Name <span class="text-red-400">*</span></label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 placeholder-warmslate-400 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Phone Number <span class="text-red-400">*</span></label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 placeholder-warmslate-400 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="serviceNeeded" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Service Needed <span class="text-red-400">*</span></label>
+                            <select id="serviceNeeded" name="serviceNeeded" required class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm appearance-none cursor-pointer" style="background-image:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2720%27 height=%2720%27 fill=%27%235C5852%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M7 10l5 5 5-5z%27/%3E%3C/svg%3E');background-repeat:no-repeat;background-position:right 12px center;background-size:20px;">
+                                <option value="" disabled selected>Select a service</option>
+                                <optgroup label="Skin Treatments">
+                                    <option value="acne">Acne & Scar Management</option>
+                                    <option value="pigmentation">Pigmentation Treatment</option>
+                                    <option value="eczema">Eczema / Psoriasis Care</option>
+                                    <option value="mole-removal">Mole / Skin Tag Removal</option>
+                                    <option value="skin-allergy">Skin Allergy Testing</option>
+                                </optgroup>
+                                <optgroup label="Trichology">
+                                    <option value="prp">PRP Therapy</option>
+                                    <option value="mesotherapy">Mesotherapy</option>
+                                    <option value="scalp-treatment">Scalp Treatment</option>
+                                    <option value="alopecia">Alopecia Management</option>
+                                </optgroup>
+                                <optgroup label="Anti-Aging">
+                                    <option value="botox">Botox & Fillers</option>
+                                    <option value="thread-lift">Thread Lift</option>
+                                    <option value="chemical-peel">Chemical Peel</option>
+                                    <option value="hydrafacial">HydraFacial</option>
+                                </optgroup>
+                                <optgroup label="Laser Treatments">
+                                    <option value="laser-hair">Laser Hair Removal</option>
+                                    <option value="co2-laser">CO2 Laser Resurfacing</option>
+                                    <option value="ipl">IPL Therapy</option>
+                                    <option value="tattoo-removal">Tattoo Removal</option>
+                                </optgroup>
+                                <option value="consultation">General Consultation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="preferredDate" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Preferred Date <span class="text-red-400">*</span></label>
+                                <input type="date" id="preferredDate" name="preferredDate" required class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm cursor-pointer">
+                            </div>
+                            <div>
+                                <label for="preferredTime" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Preferred Time</label>
+                                <select id="preferredTime" name="preferredTime" class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm appearance-none cursor-pointer" style="background-image:url('data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2720%27 height=%2720%27 fill=%27%235C5852%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M7 10l5 5 5-5z%27/%3E%3C/svg%3E');background-repeat:no-repeat;background-position:right 12px center;background-size:20px;">
+                                    <option value="" disabled selected>Select time slot</option>
+                                    <option value="morning">Morning (9 AM – 12 PM)</option>
+                                    <option value="afternoon">Afternoon (12 PM – 4 PM)</option>
+                                    <option value="evening">Evening (4 PM – 8 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="notes" class="block text-sm font-semibold text-warmslate-800 mb-1.5">Additional Notes</label>
+                            <textarea id="notes" name="notes" rows="3" placeholder="Any specific concerns or questions..." class="w-full px-4 py-3 rounded-xl border border-cream-300 bg-cream-50 text-warmslate-900 placeholder-warmslate-400 focus:outline-none focus:ring-2 focus:ring-champagne-400 focus:border-champagne-400 transition-all duration-300 text-sm resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-champagne-500 hover:bg-champagne-600 text-white py-4 rounded-full text-base font-semibold shadow-xl shadow-champagne-500/25 hover:shadow-champagne-600/30 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2">
+                            Confirm Booking
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        </button>
+                        <p class="text-xs text-center text-warmslate-500 mt-3">We'll contact you within 24 hours to confirm your appointment. No payment required now.</p>
+                    </form>
+                    <div id="formSuccess" class="hidden text-center py-8">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-green-100 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-warmslate-900 mb-2">Booking Request Received!</h3>
+                        <p class="text-warmslate-600">Thank you! Our team will reach out within 24 hours to confirm your appointment at our Solapur clinic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-warmslate-950 text-cream-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4"><div class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne-400 to-champagne-600 flex items-center justify-center shadow-lg"><span class="text-white font-serif text-xl font-bold">E</span></div><span class="font-serif text-xl font-semibold text-white">Elite Cosmic Clinic</span></div>
+                    <p class="text-cream-300 text-sm leading-relaxed mb-4">Premium dermatology, trichology, and advanced cosmetic care in Solapur, Maharashtra.</p>
+                    <span class="inline-flex items-center gap-1 text-xs text-cream-300 bg-warmslate-800 px-2.5 py-1 rounded-full">📍 Solapur, MH</span>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="index.html" class="text-cream-300 hover:text-champagne-400 text-sm">Home</a></li>
+                        <li><a href="about.html" class="text-cream-300 hover:text-champagne-400 text-sm">About Us</a></li>
+                        <li><a href="services.html" class="text-cream-300 hover:text-champagne-400 text-sm">Services</a></li>
+                        <li><a href="contact.html" class="text-cream-300 hover:text-champagne-400 text-sm">Contact</a></li>
+                        <li><a href="#" class="text-cream-300 hover:text-champagne-400 text-sm">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Operating Hours</h4>
+                    <ul class="space-y-2 text-sm text-cream-300">
+                        <li class="flex justify-between"><span>Mon – Sat</span><span class="text-white font-medium">9:00 AM – 8:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday</span><span class="text-white font-medium">10:00 AM – 2:00 PM</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Contact</h4>
+                    <address class="not-italic text-sm text-cream-300 space-y-2">
+                        <p>42, Goldfinch Complex, Railway Lines, Solapur – 413001, Maharashtra</p>
+                        <p>📞 <a href="tel:+912172000000" class="hover:text-champagne-400">+91 217 200 0000</a></p>
+                        <p>✉️ <a href="mailto:care@elitecosmicclinic.com" class="hover:text-champagne-400">care@elitecosmicclinic.com</a></p>
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-warmslate-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+                <p class="text-xs text-cream-400">&copy; 2025 Elite Cosmic Clinic, Solapur. All rights reserved.</p>
+                <p class="text-xs text-cream-400">Designed with care for the Solapur community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

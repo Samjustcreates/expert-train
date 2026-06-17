@@ -1,0 +1,173 @@
+/* /css/style.css */
+/* ============================================
+   Elite Cosmic Clinic — Custom Styles
+   ============================================ */
+
+/* --- Smooth Scrolling --- */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+/* --- Selection Styling --- */
+::selection {
+    background-color: #C9A96E;
+    color: #FFFBF5;
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #FEF5EC;
+}
+::-webkit-scrollbar-thumb {
+    background: #D4B98C;
+    border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #B8944A;
+}
+
+/* --- Focus Ring Override --- */
+*:focus-visible {
+    outline: 2px solid #C9A96E;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* --- Navbar Glassmorphism Enhancement --- */
+#mainNav {
+    transition: background-color 0.4s ease, box-shadow 0.4s ease, backdrop-filter 0.4s ease;
+}
+#mainNav.scrolled {
+    background-color: rgba(255, 251, 245, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 4px 24px rgba(44, 41, 38, 0.06);
+}
+
+/* --- Active Nav Link --- */
+.nav-link.active-nav {
+    color: #B8944A !important;
+    background-color: #FEF5EC;
+    font-weight: 600;
+}
+
+/* --- Mobile Menu Transition --- */
+#mobileMenu {
+    transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+    opacity: 0;
+}
+#mobileMenu.open {
+    max-height: 500px;
+    opacity: 1;
+}
+#mobileMenu.closing {
+    max-height: 0;
+    opacity: 0;
+}
+
+/* --- Reveal on Scroll (base state) --- */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.reveal-on-scroll.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Staggered Reveal for Grid Children --- */
+.reveal-on-scroll.revealed + .reveal-on-scroll {
+    transition-delay: 0.1s;
+}
+
+/* --- Button Ripple / Micro-Interaction --- */
+button:active,
+a:active {
+    transform: scale(0.97);
+}
+
+/* --- Form Input Autofill Style --- */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 30px #FFFBF5 inset !important;
+    -webkit-text-fill-color: #3D3A35 !important;
+    border-color: #D4B98C !important;
+}
+
+/* --- Custom Date Input Icon (WebKit) --- */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: invert(60%) sepia(20%) saturate(600%) hue-rotate(355deg) brightness(90%);
+    opacity: 0.7;
+}
+
+/* --- Smooth Link Underline (for inline links) --- */
+a.text-link {
+    position: relative;
+    text-decoration: none;
+}
+a.text-link::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 0;
+    height: 1.5px;
+    background: #C9A96E;
+    transition: width 0.35s ease;
+}
+a.text-link:hover::after {
+    width: 100%;
+}
+
+/* --- Card Lift Transition --- */
+.card-lift {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.card-lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(44, 41, 38, 0.1);
+}
+
+/* --- Pulse Animation for CTA --- */
+@keyframes pulseGlow {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(201, 169, 110, 0.35);
+    }
+    50% {
+        box-shadow: 0 0 0 14px rgba(201, 169, 110, 0);
+    }
+}
+.pulse-glow {
+    animation: pulseGlow 2.8s ease-in-out infinite;
+}
+
+/* --- Responsive Typography Tweaks --- */
+@media (max-width: 640px) {
+    .font-serif {
+        letter-spacing: -0.01em;
+    }
+    h1.font-serif {
+        line-height: 1.15;
+    }
+}
+
+/* --- Print Styles --- */
+@media print {
+    header,
+    footer,
+    #mobileMenu,
+    #mobileMenuBtn {
+        display: none !important;
+    }
+    body {
+        background: #fff;
+        color: #000;
+    }
+}

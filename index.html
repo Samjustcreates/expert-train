@@ -1,0 +1,426 @@
+<!-- /index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elite Cosmic Clinic - Premium Dermatology, Trichology & Advanced Cosmetic Clinic in Solapur, Maharashtra. Certified dermatologists, FDA-approved technology, and a sterilized environment for all your skin, hair, and anti-aging needs.">
+    <meta name="keywords" content="dermatologist Solapur, skin clinic Solapur, trichology Solapur, laser treatment Solapur, anti-aging Solapur, cosmetic clinic Maharashtra, Elite Cosmic Clinic">
+    <meta name="author" content="Elite Cosmic Clinic">
+    <meta name="geo.region" content="IN-MH">
+    <meta name="geo.placename" content="Solapur">
+    <title>Elite Cosmic Clinic | Premium Dermatology & Cosmetic Clinic in Solapur, Maharashtra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FFFBF5',
+                            100: '#FFF8F0',
+                            200: '#FEF5EC',
+                            300: '#FDF0E0',
+                            400: '#FAE8D4',
+                            500: '#F5DCC3',
+                        },
+                        champagne: {
+                            200: '#F0E2CC',
+                            300: '#E8D5B8',
+                            400: '#D4B98C',
+                            500: '#C9A96E',
+                            600: '#B8944A',
+                            700: '#A07D3D',
+                            800: '#8B6A32',
+                        },
+                        warmslate: {
+                            500: '#7A7670',
+                            600: '#6B6660',
+                            700: '#5C5852',
+                            800: '#4A4742',
+                            900: '#3D3A35',
+                            950: '#2C2926',
+                        },
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'ui-serif', 'serif'],
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'fade-up': 'fadeUp 0.8s ease-out forwards',
+                        'fade-in-slow': 'fadeIn 1.2s ease-out forwards',
+                        'slide-in-right': 'slideInRight 0.5s ease-out forwards',
+                        'pulse-soft': 'pulseSoft 2.5s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideInRight: {
+                            '0%': { opacity: '0', transform: 'translateX(30px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        },
+                        pulseSoft: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.75' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream-50 text-warmslate-900 font-sans antialiased">
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-400" id="mainNav">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 lg:py-4 flex items-center justify-between" aria-label="Main navigation">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-2 z-10 flex-shrink-0" aria-label="Elite Cosmic Clinic Home">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-champagne-400 to-champagne-600 flex items-center justify-center shadow-lg shadow-champagne-500/25">
+                    <span class="text-white font-serif text-xl sm:text-2xl font-bold leading-none">E</span>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 leading-tight block">Elite Cosmic</span>
+                    <span class="text-xs text-champagne-600 tracking-widest uppercase leading-tight block">Clinic</span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <ul class="hidden lg:flex items-center gap-1 xl:gap-2" role="list">
+                <li><a href="index.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300 active-nav">Home</a></li>
+                <li><a href="about.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">About</a></li>
+                <li><a href="services.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">Services</a></li>
+                <li><a href="contact.html" class="nav-link px-3 py-2 rounded-full text-sm font-medium text-warmslate-700 hover:text-champagne-600 hover:bg-cream-200 transition-all duration-300">Contact</a></li>
+            </ul>
+
+            <!-- CTA + Mobile Toggle -->
+            <div class="flex items-center gap-3 z-10">
+                <a href="contact.html#booking-form" class="hidden sm:inline-flex items-center gap-2 bg-champagne-500 hover:bg-champagne-600 text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-lg shadow-champagne-500/30 hover:shadow-champagne-600/35 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0">
+                    Book Consultation
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                </a>
+                <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-full text-warmslate-700 hover:bg-cream-200 transition-colors duration-300" aria-label="Toggle menu" aria-expanded="false">
+                    <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="lg:hidden bg-cream-50/98 backdrop-blur-xl border-t border-cream-300 shadow-2xl transition-all duration-400 max-h-0 overflow-hidden">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Home</a>
+                <a href="about.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">About</a>
+                <a href="services.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Services</a>
+                <a href="contact.html" class="block px-4 py-3 rounded-xl text-warmslate-800 font-medium hover:bg-cream-200 transition-colors duration-200 mobile-nav-link">Contact</a>
+                <a href="contact.html#booking-form" class="block mt-3 text-center bg-champagne-500 hover:bg-champagne-600 text-white px-5 py-3 rounded-full text-sm font-semibold shadow-lg shadow-champagne-500/25 transition-all duration-300">Book Consultation</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Spacer for fixed nav -->
+    <div class="h-16 lg:h-20"></div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="relative overflow-hidden bg-gradient-to-b from-cream-100 via-cream-50 to-cream-50 pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-32" aria-labelledby="hero-heading">
+            <div class="absolute top-0 right-0 w-72 sm:w-96 h-72 sm:h-96 bg-champagne-300/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-64 sm:w-80 h-64 sm:h-80 bg-cream-400/30 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+                    <div class="text-center lg:text-left reveal-on-scroll">
+                        <span class="inline-block bg-cream-200 text-champagne-700 text-xs sm:text-sm font-semibold tracking-widest uppercase px-4 py-1.5 rounded-full mb-5 sm:mb-6">Located in Solapur, Maharashtra</span>
+                        <h1 id="hero-heading" class="font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-warmslate-950 leading-tight mb-5 sm:mb-6">
+                            Where <span class="text-champagne-600 italic">Radiant Skin</span> Meets Science
+                        </h1>
+                        <p class="text-base sm:text-lg text-warmslate-600 leading-relaxed mb-7 sm:mb-8 max-w-lg mx-auto lg:mx-0">
+                            Elite Cosmic Clinic brings world-class dermatology, trichology, and advanced cosmetic care to the heart of Solapur. Experience the perfect blend of medical precision and luxurious care.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                            <a href="contact.html#booking-form" class="inline-flex items-center justify-center gap-2 bg-champagne-500 hover:bg-champagne-600 text-white px-7 py-3.5 rounded-full text-base font-semibold shadow-lg shadow-champagne-500/30 hover:shadow-champagne-600/35 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0">
+                                Book Your Consultation
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            </a>
+                            <a href="services.html" class="inline-flex items-center justify-center gap-2 border-2 border-warmslate-300 hover:border-champagne-400 text-warmslate-700 hover:text-champagne-600 px-7 py-3.5 rounded-full text-base font-semibold transition-all duration-300">
+                                Explore Services
+                            </a>
+                        </div>
+                        <!-- Trust Badges -->
+                        <div class="flex flex-wrap gap-3 sm:gap-4 mt-8 justify-center lg:justify-start">
+                            <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm text-warmslate-600 bg-cream-100 px-3 py-1.5 rounded-full"><span class="w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs">✓</span> Certified Dermatologists</span>
+                            <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm text-warmslate-600 bg-cream-100 px-3 py-1.5 rounded-full"><span class="w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs">✓</span> FDA-Approved Tech</span>
+                            <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm text-warmslate-600 bg-cream-100 px-3 py-1.5 rounded-full"><span class="w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-xs">✓</span> Sterilized Environment</span>
+                        </div>
+                    </div>
+                    <div class="relative reveal-on-scroll">
+                        <div class="aspect-[4/3] sm:aspect-[5/4] lg:aspect-[4/5] rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl shadow-warmslate-900/10 border-4 border-cream-100">
+                            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&h=1000&fit=crop&crop=center" alt="Elite Cosmic Clinic premium dermatology treatment room in Solapur" class="w-full h-full object-cover" loading="eager" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg, #FDF0E0 0%, #FAE8D4 50%, #F5DCC3 100%)';">
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-white rounded-xl sm:rounded-2xl shadow-xl p-3 sm:p-4 flex items-center gap-3 z-10">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-champagne-100 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6 text-champagne-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs sm:text-sm font-semibold text-warmslate-800">4.9 / 5.0 Rating</p>
+                                <p class="text-xs text-warmslate-500">Trusted by 2,500+ patients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USP SECTION -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-white" aria-labelledby="usp-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16 reveal-on-scroll">
+                    <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">Why Choose Us</span>
+                    <h2 id="usp-heading" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-warmslate-950 mt-2 mb-4">The Elite Difference</h2>
+                    <p class="text-warmslate-600 max-w-2xl mx-auto text-base sm:text-lg">We combine medical-grade expertise with a luxurious, patient-first experience — right here in Solapur.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                    <div class="bg-cream-50 rounded-2xl p-6 sm:p-8 text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-400 border border-cream-200 reveal-on-scroll">
+                        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-champagne-100 flex items-center justify-center">
+                            <svg class="w-7 h-7 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-2">Board-Certified Experts</h3>
+                        <p class="text-warmslate-600 text-sm leading-relaxed">Our dermatologists are certified by leading medical boards with 15+ years of combined experience.</p>
+                    </div>
+                    <div class="bg-cream-50 rounded-2xl p-6 sm:p-8 text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-400 border border-cream-200 reveal-on-scroll">
+                        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-champagne-100 flex items-center justify-center">
+                            <svg class="w-7 h-7 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-2">FDA-Approved Technology</h3>
+                        <p class="text-warmslate-600 text-sm leading-relaxed">We use only FDA-cleared lasers and equipment for all treatments, ensuring safety and efficacy.</p>
+                    </div>
+                    <div class="bg-cream-50 rounded-2xl p-6 sm:p-8 text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-400 border border-cream-200 reveal-on-scroll">
+                        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-champagne-100 flex items-center justify-center">
+                            <svg class="w-7 h-7 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-2">Compassionate Care</h3>
+                        <p class="text-warmslate-600 text-sm leading-relaxed">Every patient receives a personalized treatment plan in a warm, judgment-free environment.</p>
+                    </div>
+                    <div class="bg-cream-50 rounded-2xl p-6 sm:p-8 text-center hover:shadow-xl hover:-translate-y-1 transition-all duration-400 border border-cream-200 reveal-on-scroll">
+                        <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-champagne-100 flex items-center justify-center">
+                            <svg class="w-7 h-7 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-warmslate-900 mb-2">Solapur's Trusted Clinic</h3>
+                        <p class="text-warmslate-600 text-sm leading-relaxed">Proudly serving the Solapur community with accessible, premium care close to home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCTOR PROFILES -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-cream-50" aria-labelledby="doctors-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16 reveal-on-scroll">
+                    <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">Meet Our Specialists</span>
+                    <h2 id="doctors-heading" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-warmslate-950 mt-2 mb-4">Led by Expert Physicians</h2>
+                    <p class="text-warmslate-600 max-w-2xl mx-auto text-base sm:text-lg">Our team of highly qualified dermatologists and trichologists are dedicated to delivering exceptional results.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 lg:gap-10">
+                    <!-- Doctor 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400 hover:-translate-y-2 border border-cream-200 reveal-on-scroll">
+                        <div class="aspect-[3/4] overflow-hidden bg-cream-200">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=800&fit=crop&crop=face" alt="Dr. Ananya Deshmukh - Lead Dermatologist at Elite Cosmic Clinic Solapur" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(180deg, #FDF0E0 0%, #FAE8D4 100%)';">
+                        </div>
+                        <div class="p-5 sm:p-6 text-center">
+                            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-warmslate-900">Dr. Ananya Deshmukh</h3>
+                            <p class="text-champagne-600 text-sm font-medium mt-1">MD - Dermatology, Venereology & Leprosy</p>
+                            <p class="text-warmslate-600 text-sm mt-2 leading-relaxed">Lead Dermatologist with 8+ years of experience in clinical and aesthetic dermatology. Specializes in laser treatments and anti-aging protocols.</p>
+                        </div>
+                    </div>
+                    <!-- Doctor 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400 hover:-translate-y-2 border border-cream-200 reveal-on-scroll">
+                        <div class="aspect-[3/4] overflow-hidden bg-cream-200">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&h=800&fit=crop&crop=face" alt="Dr. Vikram Patil - Trichology Specialist at Elite Cosmic Clinic Solapur" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(180deg, #FDF0E0 0%, #FAE8D4 100%)';">
+                        </div>
+                        <div class="p-5 sm:p-6 text-center">
+                            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-warmslate-900">Dr. Vikram Patil</h3>
+                            <p class="text-champagne-600 text-sm font-medium mt-1">MD - Dermatology, Fellowship in Trichology</p>
+                            <p class="text-warmslate-600 text-sm mt-2 leading-relaxed">Trichology expert with advanced training in hair restoration, PRP therapy, and scalp health. Passionate about non-surgical hair solutions.</p>
+                        </div>
+                    </div>
+                    <!-- Doctor 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-400 hover:-translate-y-2 border border-cream-200 reveal-on-scroll">
+                        <div class="aspect-[3/4] overflow-hidden bg-cream-200">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=600&h=800&fit=crop&crop=face" alt="Dr. Priya Kulkarni - Cosmetic Dermatologist at Elite Cosmic Clinic Solapur" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(180deg, #FDF0E0 0%, #FAE8D4 100%)';">
+                        </div>
+                        <div class="p-5 sm:p-6 text-center">
+                            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-warmslate-900">Dr. Priya Kulkarni</h3>
+                            <p class="text-champagne-600 text-sm font-medium mt-1">MD - Dermatology, Diplomate in Cosmetic Dermatology</p>
+                            <p class="text-warmslate-600 text-sm mt-2 leading-relaxed">Cosmetic dermatology specialist focused on injectables, chemical peels, and skin rejuvenation with a gentle, artistic touch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SUMMARY -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-white" aria-labelledby="services-summary-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16 reveal-on-scroll">
+                    <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">What We Offer</span>
+                    <h2 id="services-summary-heading" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-warmslate-950 mt-2 mb-4">Comprehensive Care Under One Roof</h2>
+                    <p class="text-warmslate-600 max-w-2xl mx-auto text-base sm:text-lg">From medical dermatology to advanced cosmetics — every treatment is tailored to you.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 reveal-on-scroll">
+                    <a href="services.html#skin" class="group bg-cream-50 rounded-2xl p-6 sm:p-7 border border-cream-200 hover:border-champagne-300 hover:shadow-xl transition-all duration-400 hover:-translate-y-1 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-champagne-100 flex items-center justify-center group-hover:bg-champagne-200 transition-colors duration-300">
+                            <svg class="w-8 h-8 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+                        </div>
+                        <h3 class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 mb-2">Skin Treatments</h3>
+                        <p class="text-warmslate-600 text-sm">Acne, pigmentation, eczema, psoriasis & more.</p>
+                    </a>
+                    <a href="services.html#hair" class="group bg-cream-50 rounded-2xl p-6 sm:p-7 border border-cream-200 hover:border-champagne-300 hover:shadow-xl transition-all duration-400 hover:-translate-y-1 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-champagne-100 flex items-center justify-center group-hover:bg-champagne-200 transition-colors duration-300">
+                            <svg class="w-8 h-8 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.042 21.672L13.684 16.6m0 0l-2.51 2.225.569-9.47 5.227 7.917-3.286-.672zm-7.518-.267A8.25 8.25 0 1120.25 10.5M8.288 14.212A5.25 5.25 0 1117.25 10.5"/></svg>
+                        </div>
+                        <h3 class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 mb-2">Trichology</h3>
+                        <p class="text-warmslate-600 text-sm">Hair fall, PRP, mesotherapy, scalp treatments.</p>
+                    </a>
+                    <a href="services.html#anti-aging" class="group bg-cream-50 rounded-2xl p-6 sm:p-7 border border-cream-200 hover:border-champagne-300 hover:shadow-xl transition-all duration-400 hover:-translate-y-1 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-champagne-100 flex items-center justify-center group-hover:bg-champagne-200 transition-colors duration-300">
+                            <svg class="w-8 h-8 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 mb-2">Anti-Aging</h3>
+                        <p class="text-warmslate-600 text-sm">Botox, fillers, thread lifts, skin tightening.</p>
+                    </a>
+                    <a href="services.html#laser" class="group bg-cream-50 rounded-2xl p-6 sm:p-7 border border-cream-200 hover:border-champagne-300 hover:shadow-xl transition-all duration-400 hover:-translate-y-1 text-center">
+                        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-champagne-100 flex items-center justify-center group-hover:bg-champagne-200 transition-colors duration-300">
+                            <svg class="w-8 h-8 text-champagne-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="font-serif text-lg sm:text-xl font-semibold text-warmslate-900 mb-2">Laser Treatments</h3>
+                        <p class="text-warmslate-600 text-sm">Laser hair removal, CO2 laser, IPL, tattoo removal.</p>
+                    </a>
+                </div>
+                <div class="text-center mt-10 reveal-on-scroll">
+                    <a href="services.html" class="inline-flex items-center gap-2 text-champagne-600 hover:text-champagne-700 font-semibold text-sm sm:text-base transition-colors duration-300">
+                        View All Services
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- REVIEWS / TESTIMONIALS -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-cream-100" aria-labelledby="reviews-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 sm:mb-16 reveal-on-scroll">
+                    <span class="text-champagne-600 text-sm font-semibold tracking-widest uppercase">Patient Love</span>
+                    <h2 id="reviews-heading" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-warmslate-950 mt-2 mb-4">What Our Patients Say</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-cream-200 reveal-on-scroll">
+                        <div class="flex gap-1 mb-4 text-champagne-500">★★★★★</div>
+                        <p class="text-warmslate-700 leading-relaxed mb-4 italic">"Elite Cosmic Clinic transformed my skin. Dr. Ananya is incredibly thorough and the clinic feels world-class right here in Solapur. I travel from Pune just for my appointments!"</p>
+                        <p class="font-semibold text-warmslate-900 text-sm">— Radhika S.</p>
+                        <p class="text-warmslate-500 text-xs">Solapur</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-cream-200 reveal-on-scroll">
+                        <div class="flex gap-1 mb-4 text-champagne-500">★★★★★</div>
+                        <p class="text-warmslate-700 leading-relaxed mb-4 italic">"After years of hair fall issues, Dr. Vikram's trichology treatment gave me my confidence back. The PRP sessions were comfortable and the results are truly visible. Best in Solapur!"</p>
+                        <p class="font-semibold text-warmslate-900 text-sm">— Amit K.</p>
+                        <p class="text-warmslate-500 text-xs">Solapur</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-cream-200 reveal-on-scroll">
+                        <div class="flex gap-1 mb-4 text-champagne-500">★★★★★</div>
+                        <p class="text-warmslate-700 leading-relaxed mb-4 italic">"The anti-aging laser treatment was painless and results were visible within weeks. The staff made me feel so comfortable. Highly recommend to anyone in Maharashtra!"</p>
+                        <p class="font-semibold text-warmslate-900 text-sm">— Sunita P.</p>
+                        <p class="text-warmslate-500 text-xs">Pune</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="py-16 sm:py-20 lg:py-24 bg-white" aria-labelledby="cta-heading">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-on-scroll">
+                <div class="bg-gradient-to-br from-cream-100 to-cream-200 rounded-3xl p-8 sm:p-12 lg:p-16 shadow-xl border border-cream-300">
+                    <h2 id="cta-heading" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-warmslate-950 mb-4">Ready to Transform Your Skin?</h2>
+                    <p class="text-warmslate-600 text-base sm:text-lg mb-8 max-w-xl mx-auto">Book a consultation with Solapur's most trusted dermatology clinic and take the first step toward radiant, healthy skin.</p>
+                    <a href="contact.html#booking-form" class="inline-flex items-center gap-2 bg-champagne-500 hover:bg-champagne-600 text-white px-8 py-4 rounded-full text-base sm:text-lg font-semibold shadow-xl shadow-champagne-500/30 hover:shadow-champagne-600/35 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0">
+                        Schedule Your Visit
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-warmslate-950 text-cream-200 pt-16 pb-8" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-champagne-400 to-champagne-600 flex items-center justify-center shadow-lg">
+                            <span class="text-white font-serif text-xl font-bold">E</span>
+                        </div>
+                        <span class="font-serif text-xl font-semibold text-white">Elite Cosmic Clinic</span>
+                    </div>
+                    <p class="text-cream-300 text-sm leading-relaxed mb-4">Premium dermatology, trichology, and advanced cosmetic care in Solapur, Maharashtra.</p>
+                    <div class="flex gap-3">
+                        <span class="inline-flex items-center gap-1 text-xs text-cream-300 bg-warmslate-800 px-2.5 py-1 rounded-full">📍 Solapur, MH</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5">
+                        <li><a href="index.html" class="text-cream-300 hover:text-champagne-400 text-sm transition-colors duration-200">Home</a></li>
+                        <li><a href="about.html" class="text-cream-300 hover:text-champagne-400 text-sm transition-colors duration-200">About Us</a></li>
+                        <li><a href="services.html" class="text-cream-300 hover:text-champagne-400 text-sm transition-colors duration-200">Services</a></li>
+                        <li><a href="contact.html" class="text-cream-300 hover:text-champagne-400 text-sm transition-colors duration-200">Contact</a></li>
+                        <li><a href="#" class="text-cream-300 hover:text-champagne-400 text-sm transition-colors duration-200">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Operating Hours</h4>
+                    <ul class="space-y-2 text-sm text-cream-300">
+                        <li class="flex justify-between"><span>Monday – Saturday</span><span class="text-white font-medium">9:00 AM – 8:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday</span><span class="text-white font-medium">10:00 AM – 2:00 PM</span></li>
+                    </ul>
+                    <p class="text-xs text-cream-400 mt-3">Closed on public holidays</p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-white mb-4">Contact</h4>
+                    <address class="not-italic text-sm text-cream-300 space-y-2">
+                        <p>42, Goldfinch Complex,<br>Railway Lines,<br>Solapur – 413001,<br>Maharashtra, India</p>
+                        <p class="mt-3">📞 <a href="tel:+912172000000" class="hover:text-champagne-400 transition-colors">+91 217 200 0000</a></p>
+                        <p>✉️ <a href="mailto:care@elitecosmicclinic.com" class="hover:text-champagne-400 transition-colors">care@elitecosmicclinic.com</a></p>
+                    </address>
+                </div>
+            </div>
+            <!-- Map Placeholder -->
+            <div class="mb-8 rounded-xl overflow-hidden bg-warmslate-800 h-48 sm:h-56 flex items-center justify-center border border-warmslate-700">
+                <div class="text-center text-cream-400">
+                    <svg class="w-10 h-10 mx-auto mb-2 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <p class="text-sm">Google Maps — Elite Cosmic Clinic, Solapur</p>
+                    <p class="text-xs opacity-60">42, Goldfinch Complex, Railway Lines, Solapur – 413001</p>
+                </div>
+            </div>
+            <div class="border-t border-warmslate-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+                <p class="text-xs text-cream-400">&copy; 2025 Elite Cosmic Clinic, Solapur. All rights reserved.</p>
+                <p class="text-xs text-cream-400">Designed with care for the Solapur community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
